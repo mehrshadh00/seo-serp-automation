@@ -13,7 +13,9 @@ class Settings:
     results_per_search: int = 10
     organic_results_per_keyword: int = 5
     timeout_seconds: int = 30
-    max_retries: int = 3
+    # One retry bounds a single 1,000-keyword run to at most 2,000 attempts.
+    # The advertised signup allowance has been 2,500 queries; verify current terms/quota.
+    max_retries: int = 1
     retry_backoff_seconds: float = 2.0
 
     @classmethod
