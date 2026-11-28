@@ -32,7 +32,7 @@ A resumable Python tool for Persian Google search research. It reads an Excel wo
     .\.venv\Scripts\Activate.ps1
 
     python -m pip install --upgrade pip
-    pip install -r requirements-dev.txt
+    pip install -e ".[dev]"
 
     Copy-Item .env.example .env
     notepad .env
@@ -84,7 +84,6 @@ The Search Errors worksheet is added only when one or more keywords fail.
 
 ## Tests
 
-    pip install -r requirements-dev.txt
     pytest
 
 ## Important limitations
